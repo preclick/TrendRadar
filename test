@@ -1,0 +1,9 @@
+def main():
+    print("Hello from forked repository!")
+    print("This is my modification.")
+    
+def new_function():
+    return "New feature added!"
+
+if __name__ == "__main__":
+    main()
